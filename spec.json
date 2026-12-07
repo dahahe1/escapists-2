@@ -1,0 +1,12 @@
+{
+  "repo": "dahahe1/escapists-2",
+  "tagPrefix": "s",
+  "sources": [
+    { "github": "riddddy/Escapists-2-WebGL", "ref": "main" }
+  ],
+  "join": "^(.*)\\.part(\\d{3})$",
+  "gunzip": ["Build/WebGL.data.gz", "Build/WebGL.framework.js.gz", "Build/WebGL.wasm.gz"],
+  "add": { "index.html": "index.html" },
+  "pages": ["index.html"],
+  "home": ["^TemplateData/", "^Build/WebGL\\.loader\\.js$", "^manifest\\.json$", "^StreamingAssets/UnityServicesProjectConfiguration\\.json$"]
+}
